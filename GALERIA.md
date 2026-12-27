@@ -1,6 +1,6 @@
 # Galería de Kopetools
 
-Capturas de la versión de prueba con lecturas de ejemplo.
+Capturas de Kopetools 0.4.0 con lecturas de ejemplo.
 
 | **Inicio**<br><a href="images/inicio.jpg"><img src="images/inicio.jpg" width="235" alt="Inicio"></a> | **Espectro de audio**<br><a href="images/espectro.jpg"><img src="images/espectro.jpg" width="235" alt="Espectro de audio"></a> |
 | :---: | :---: |

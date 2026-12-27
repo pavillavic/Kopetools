@@ -1,6 +1,6 @@
 # Kopetools gallery
 
-Preview screenshots with sample readings. Screens are shown in Spanish.
+Screenshots with sample readings. Screens are shown in Spanish.
 
 | **Home**<br><a href="images/inicio.jpg"><img src="images/inicio.jpg" width="235" alt="Home"></a> | **Audio spectrum**<br><a href="images/espectro.jpg"><img src="images/espectro.jpg" width="235" alt="Audio spectrum"></a> |
 | :---: | :---: |

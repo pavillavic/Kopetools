@@ -16,4 +16,4 @@ Use **Templates** to start with an example or open **Create**. Pick sources, par
 
 Open the weather globe. Use **Layers** to switch datasets and pressure levels. Read the timestamp and source shown on the map. Online layers are requested from their providers.
 
-[Full manual (Spanish)](https://github.com/pavillavic/Kopetools/releases/download/v0.4.0-dev/Kopetools-Manual-ES.pdf) · [Home](README.md)
+[Full manual (Spanish)](https://github.com/pavillavic/Kopetools/releases/download/v0.4.0/Kopetools-Manual-ES.pdf) · [Home](README.md)
