@@ -16,4 +16,4 @@ Abre **Plantillas** para usar un ejemplo o toca **Crear**. Elige las fuentes, lo
 
 Abre el globo meteorológico. En **Capas** puedes cambiar el conjunto de datos y el nivel de presión. Consulta el proveedor y la fecha del mapa. Las capas en línea se solicitan a sus proveedores.
 
-[Manual completo en PDF](https://github.com/pavillavic/Kopetools/releases/download/v0.4.0/Kopetools-Manual-ES.pdf) · [Inicio](README.md)
+[Manual completo en PDF](https://github.com/pavillavic/Kopetools/releases/download/v0.5.0/Kopetools-Manual-ES.pdf) · [Inicio](README.md)
